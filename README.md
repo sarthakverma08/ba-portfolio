@@ -2,7 +2,7 @@
 
 Business analyst with 5 years in Amazon customer operations, an MBA in Finance, and project work in requirements documentation and data analysis (SQL, Excel, Power BI, Jira).
 
-Contact: [email] | [LinkedIn URL]
+Contact: [sarthakv32@gmail.com] | [https://www.linkedin.com/in/sarthak-verma-3b3a72b2/]
 
 ## Projects
 
